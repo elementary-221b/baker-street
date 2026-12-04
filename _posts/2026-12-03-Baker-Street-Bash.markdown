@@ -3,7 +3,7 @@ layout: post
 title: "The Baker Street Bash: Mastering the Linux CLI for Cyber Sleuths"
 date: 2026-12-03 18:49:00 -0500
 description: Step into a browser-based Debian terminal simulator to practice foundational Linux commands, explore CompTIA cybersecurity concepts, and learn terminal shortcuts that make you look like a seasoned investigator.
-img: # Add image post (optional, e.g., baker-street-terminal.png)
+img: terminal_wizard.png
 tags: [Cybersecurity, Linux, CLI, CompTIA, Interactive]
 ---
 
