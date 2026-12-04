@@ -7,9 +7,6 @@ img: terminal_wizard.png
 tags: [Cybersecurity, Linux, CLI, CompTIA, Interactive]
 ---
 
-> *"You see, but you do not observe. The distinction is clear."*  
-> — Sherlock Holmes (paraphrased for anyone staring blankly at `/var/log/auth.log`)
-
 When Moriarty compromises a server, he rarely leaves a calling card in a graphical user interface. The real clues—rogue cron jobs, altered file permissions, suspicious network sockets, and hidden dotfiles—live beneath the surface. Whether you are studying for your **CompTIA Linux+** or **CompTIA Security+** certifications, or you are a bleeding-edge threat hunter triaging a live incident, the command-line interface (CLI) is your magnifying glass.
 
 Below is an interactive, self-contained **Debian-style Linux terminal simulator**. It requires no server backend and runs directly inside your browser. Follow the guided investigation inside the terminal to inspect a simulated compromise at `221b-baker-st`.
