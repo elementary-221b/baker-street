@@ -209,6 +209,7 @@ Because Kasm listens on `TCP/443` and we kept `TCP/443` closed on the OCI Securi
             style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
             src="https://www.youtube.com/embed/U7e-mcJdZok?si=-GWZ66CxLnVTMU5h&amp;start=55" 
             title="create the ULTIMATE hacking lab in 5min!! (Docker Containers STREAMING Kali Linux to your browser)" 
+            referrerpolicy="strict-origin-when-cross-origin" 
             frameborder="0" 
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
             allowfullscreen>
