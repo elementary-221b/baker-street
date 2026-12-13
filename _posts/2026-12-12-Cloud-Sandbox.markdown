@@ -203,6 +203,25 @@ Because Kasm listens on `TCP/443` and we kept `TCP/443` closed on the OCI Securi
 
 ---
 
+<div style="margin: 30px 0; text-align: center;">
+    <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; border-radius: 8px; border: 1px solid #333;">
+        <iframe 
+            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
+            src="https://www.youtube.com/embed/U7e-mcJdZok&t" 
+            title="create the ULTIMATE hacking lab in 5min!! (Docker Containers STREAMING Kali Linux to your browser)" 
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+            allowfullscreen>
+        </iframe>
+    </div>
+    <div style="margin-top: 10px; font-size: 0.85em; color: #888; font-style: italic;">
+        Video credit: <a href="https://www.youtube.com/@NetworkChuck" target="_blank" style="color: #007bff; text-decoration: none;">NetworkChuck Official Channel</a> | 
+        Platform provided by <a href="https://networkchuck.com/" target="_blank" style="color: #007bff; text-decoration: none;">NetworkChuck.com</a>
+    </div>
+</div>
+
+---
+
 ## Bonus Trick: "Kasm - Open in Isolation" Browser Extension
 
 Suppose you are investigating a suspicious link from a phishing report or a threat-intelligence feed. Instead of copying and pasting the URL manually, you can right-click any link in your local browser and detonate it directly inside a disposable Kasm Chrome container.
