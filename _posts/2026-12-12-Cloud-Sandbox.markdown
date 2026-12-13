@@ -207,7 +207,7 @@ Because Kasm listens on `TCP/443` and we kept `TCP/443` closed on the OCI Securi
     <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; border-radius: 8px; border: 1px solid #333;">
         <iframe 
             style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            src="https://www.youtube.com/embed/mcJdZok&t" 
+            src="https://www.youtube.com/embed/U7e-mcJdZok?si=-GWZ66CxLnVTMU5h&amp;start=55" 
             title="create the ULTIMATE hacking lab in 5min!! (Docker Containers STREAMING Kali Linux to your browser)" 
             frameborder="0" 
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
