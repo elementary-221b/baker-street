@@ -56,8 +56,12 @@ If you do not already have a VCN in your home region:
    * Increase the size from the default ~47 GB to **120 GB** (well within your 200 GB Always Free allowance). Kasm’s container images for Kali and Nessus are hefty; skipping this step will leave you out of disk space mid-install.
 7. Click **Create** and wait for the instance state to turn **RUNNING**, then copy its **Public IPv4 Address**.
 
+![oracle]({{site.baseurl}}/assets/img/oracle-cloud-image-and-shape.gif)
+
 ### 3. Verify Initial VCN Security List Rules
 By default, the VCN Wizard creates a **Default Security List** on your public subnet allowing inbound `TCP/22` from `0.0.0.0/0`. We will keep this temporarily for our initial SSH handshake, and sever it completely once Tailscale is online.
+
+![oracle]({{site.baseurl}}/assets/img/oracle-cloud-open-port.gif)
 
 ---
 
