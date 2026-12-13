@@ -61,8 +61,6 @@ If you do not already have a VCN in your home region:
 ### 3. Verify Initial VCN Security List Rules
 By default, the VCN Wizard creates a **Default Security List** on your public subnet allowing inbound `TCP/22` from `0.0.0.0/0`. We will keep this temporarily for our initial SSH handshake, and sever it completely once Tailscale is online.
 
-![oracle]({{site.baseurl}}/assets/img/oracle-cloud-open-port.gif)
-
 ---
 
 ## Phase II: First Contact & SSH Key Hygiene
@@ -158,6 +156,8 @@ sudo ufw status numbered
 {% endhighlight %}
 
 Port 22 is now completely dark to the public internet. Even if an adversary scans your OCI public IP, every port drops packets into the void.
+
+![oracle]({{site.baseurl}}/assets/img/oracle-cloud-open-port.gif)
 
 ---
 
