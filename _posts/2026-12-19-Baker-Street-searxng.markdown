@@ -66,7 +66,7 @@ sudo apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin dock
     <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; border-radius: 8px; border: 1px solid #333;">
         <iframe 
             style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            src="https://www.youtube.com/embed/ifT6npY39Dw&t" 
+            src="https://www.youtube.com/embed/ifT6npY39Dw?si=EVBx0_-Xl89Bo6rQ" 
             title="ditch Google!! (build your own PRIVATE search engine))" 
             frameborder="0" 
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
