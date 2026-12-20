@@ -1,7 +1,7 @@
 ---
 
 layout: post
-title: "Get your incognito back"
+title: "Get Your Incognito Back"
 date: 2026-12-19 19:19:00 -0500
 description: Deploy a private, self-hosted SearXNG metasearch engine with Valkey on an Oracle Cloud ARM64 Ubuntu instance via Docker Compose, tuned for cybersecurity, OSINT, and developer workflows.
 img: 221b_searxng.png # Add your post header image in assets/img/ (optional)
@@ -59,6 +59,25 @@ sudo apt update
 {% highlight bash %}
 sudo apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
 {% endhighlight %}
+
+---
+
+<div style="margin: 30px 0; text-align: center;">
+    <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; border-radius: 8px; border: 1px solid #333;">
+        <iframe 
+            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
+            src="https://www.youtube.com/embed/ifT6npY39Dw&t" 
+            title="ditch Google!! (build your own PRIVATE search engine))" 
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+            allowfullscreen>
+        </iframe>
+    </div>
+    <div style="margin-top: 10px; font-size: 0.85em; color: #888; font-style: italic;">
+        Video credit: <a href="https://www.youtube.com/@NetworkChuck" target="_blank" style="color: #007bff; text-decoration: none;">NetworkChuck Official Channel</a> | 
+        Platform provided by <a href="https://networkchuck.com/" target="_blank" style="color: #007bff; text-decoration: none;">NetworkChuck.com</a>
+    </div>
+</div>
 
 ---
 
